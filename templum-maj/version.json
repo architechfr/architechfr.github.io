@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.04.2325",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2325.zip",
-  "sha256": "2c1b30dcea16c03ee98a048388c3975c25c1a20b4fdcace570fd7824f087b5e9",
-  "taille": 4463409,
-  "date": "2026-12-04T22:25:37.185Z",
-  "notes": "Les portes ouvrent bien les outils dans l'appli ; bouton de mise à jour réparé"
+  "version": "2026.12.04.2339",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2339.zip",
+  "sha256": "823b8630d090292e2d93a0c6eafdd4eff951910d3a986ff0b2ea3009333a8649",
+  "taille": 4463115,
+  "date": "2026-12-04T22:39:25.628Z",
+  "notes": "Outil Dates : exemples de départ retirés"
 }
