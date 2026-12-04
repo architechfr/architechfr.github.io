@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.04.2314",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2314.zip",
-  "sha256": "4304dc622cbf3822871561408c0faf0b7b1d6dde7ff0d3bf110d222d142b345b",
-  "taille": 4459662,
-  "date": "2026-12-04T22:14:39.333Z",
-  "notes": "Carte : lieu de passage indiqué, un seul compteur, plus de bulle, noms qui évitent le trait"
+  "version": "2026.12.04.2325",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2325.zip",
+  "sha256": "2c1b30dcea16c03ee98a048388c3975c25c1a20b4fdcace570fd7824f087b5e9",
+  "taille": 4463409,
+  "date": "2026-12-04T22:25:37.185Z",
+  "notes": "Les portes ouvrent bien les outils dans l'appli ; bouton de mise à jour réparé"
 }
