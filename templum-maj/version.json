@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.0025",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0025.zip",
-  "sha256": "437f2b18890dbc1f741cd7992889bab4c251ae35f872a4dfb1b79fa5f10c777c",
-  "taille": 4467040,
-  "date": "2026-12-04T23:25:20.156Z",
-  "notes": "Carte : touche un trait ou une étiquette de km pour savoir ce que c'est ; noms des rayons du soleil au bord de l'écran"
+  "version": "2026.12.05.0030",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0030.zip",
+  "sha256": "096fe6b07398504cab593d25bc1bac3782419fec283d1fb6c84ab5342c697f2a",
+  "taille": 4467914,
+  "date": "2026-12-04T23:30:38.011Z",
+  "notes": "Carte : les fiches des longueurs donnent les multiples des nombres symboliques, la part du hasard et l'écart en % de la longueur"
 }
