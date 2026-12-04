@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.04.2358",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2358.zip",
-  "sha256": "f2ea155c4d980c00d3b6287767b1dba5fee3f8c0e285ce17555971f369301f3a",
-  "taille": 4463614,
-  "date": "2026-12-04T22:58:16.019Z",
-  "notes": "Carte : boutons d'outils rangés dans Plus, Croix de France 960 au départ, « Tout voir » montre toutes les figures"
+  "version": "2026.12.05.0025",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0025.zip",
+  "sha256": "437f2b18890dbc1f741cd7992889bab4c251ae35f872a4dfb1b79fa5f10c777c",
+  "taille": 4467040,
+  "date": "2026-12-04T23:25:20.156Z",
+  "notes": "Carte : touche un trait ou une étiquette de km pour savoir ce que c'est ; noms des rayons du soleil au bord de l'écran"
 }
