@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.04.2254",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2254.zip",
-  "sha256": "db030745ee6bd372a5829afb3da7335c4ecbc2e4638836f2fa371deb22ea5ab3",
-  "taille": 4458981,
-  "date": "2026-12-04T21:54:00.585Z",
-  "notes": "Les quatre outils s'ouvrent sur place"
+  "version": "2026.12.04.2314",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2314.zip",
+  "sha256": "4304dc622cbf3822871561408c0faf0b7b1d6dde7ff0d3bf110d222d142b345b",
+  "taille": 4459662,
+  "date": "2026-12-04T22:14:39.333Z",
+  "notes": "Carte : lieu de passage indiqué, un seul compteur, plus de bulle, noms qui évitent le trait"
 }
