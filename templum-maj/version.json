@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.0030",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0030.zip",
-  "sha256": "096fe6b07398504cab593d25bc1bac3782419fec283d1fb6c84ab5342c697f2a",
-  "taille": 4467914,
-  "date": "2026-12-04T23:30:38.011Z",
-  "notes": "Carte : les fiches des longueurs donnent les multiples des nombres symboliques, la part du hasard et l'écart en % de la longueur"
+  "version": "2026.12.05.0042",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0042.zip",
+  "sha256": "0c49fd4c07ce52a8dae3e70afeda4613c0784a5662b446ab48c12ded945a47b9",
+  "taille": 4468050,
+  "date": "2026-12-04T23:42:14.238Z",
+  "notes": "Carte : couleur des tracés à ± 0,2 %, multiple écrit sur l'étiquette de km"
 }
