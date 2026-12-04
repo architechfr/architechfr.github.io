@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.0042",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0042.zip",
-  "sha256": "0c49fd4c07ce52a8dae3e70afeda4613c0784a5662b446ab48c12ded945a47b9",
-  "taille": 4468050,
-  "date": "2026-12-04T23:42:14.238Z",
-  "notes": "Carte : couleur des tracés à ± 0,2 %, multiple écrit sur l'étiquette de km"
+  "version": "2026.12.05.0046",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0046.zip",
+  "sha256": "51a524b04d16095f76a660f5df300710a1e4091767497879f8f3c9c250651c34",
+  "taille": 4468311,
+  "date": "2026-12-04T23:46:09.563Z",
+  "notes": "Carte : 669 km gardé en couleur 666 avec la mention « hors règle »"
 }
