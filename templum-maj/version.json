@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.04.2339",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2339.zip",
-  "sha256": "823b8630d090292e2d93a0c6eafdd4eff951910d3a986ff0b2ea3009333a8649",
-  "taille": 4463115,
-  "date": "2026-12-04T22:39:25.628Z",
-  "notes": "Outil Dates : exemples de départ retirés"
+  "version": "2026.12.04.2358",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.04.2358.zip",
+  "sha256": "f2ea155c4d980c00d3b6287767b1dba5fee3f8c0e285ce17555971f369301f3a",
+  "taille": 4463614,
+  "date": "2026-12-04T22:58:16.019Z",
+  "notes": "Carte : boutons d'outils rangés dans Plus, Croix de France 960 au départ, « Tout voir » montre toutes les figures"
 }
