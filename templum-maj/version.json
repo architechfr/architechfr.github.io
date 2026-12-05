@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.0156",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0156.zip",
-  "sha256": "b6dba45e4f095e37e5842253bb0d3e649eed610c461227f2048ce807fd9aeebb",
-  "taille": 4471712,
-  "date": "2026-12-05T00:56:09.732Z",
-  "notes": "Cohérence : une seule règle pour un lieu sur une ligne (0,2 %), chiffres recalculés, Présentations qui se touchent, 669 sans « hors règle »"
+  "version": "2026.12.05.0234",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0234.zip",
+  "sha256": "7f55d788f0acf3ae3a950bc8e18e75e21b8795ad0073efe438077ef98d510429",
+  "taille": 5148945,
+  "date": "2026-12-05T01:34:28.915Z",
+  "notes": "Nouveau visuel : accueil redessiné, logo, six ambiances au choix dans l’accueil et les quatre outils"
 }
