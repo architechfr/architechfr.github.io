@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.0054",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0054.zip",
-  "sha256": "1c21f9877d87d179fbe1613d61ef0fbcc17920532c0d7081205ffd95831e93e0",
-  "taille": 4468528,
-  "date": "2026-12-04T23:54:33.465Z",
-  "notes": "Soleil : angles depuis l'est ou l'ouest (ex. 31,42° S de l'est)"
+  "version": "2026.12.05.0100",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0100.zip",
+  "sha256": "47b8d6e3be09d95302c644e5974b7a5ac833f108418b4ef8eac19c7caad24d59",
+  "taille": 4468787,
+  "date": "2026-12-05T00:00:29.978Z",
+  "notes": "Directions données de deux façons : depuis le nord et depuis l'est ou l'ouest"
 }
