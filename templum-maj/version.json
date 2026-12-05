@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.0100",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0100.zip",
-  "sha256": "47b8d6e3be09d95302c644e5974b7a5ac833f108418b4ef8eac19c7caad24d59",
-  "taille": 4468787,
-  "date": "2026-12-05T00:00:29.978Z",
-  "notes": "Directions données de deux façons : depuis le nord et depuis l'est ou l'ouest"
+  "version": "2026.12.05.0156",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0156.zip",
+  "sha256": "b6dba45e4f095e37e5842253bb0d3e649eed610c461227f2048ce807fd9aeebb",
+  "taille": 4471712,
+  "date": "2026-12-05T00:56:09.732Z",
+  "notes": "Cohérence : une seule règle pour un lieu sur une ligne (0,2 %), chiffres recalculés, Présentations qui se touchent, 669 sans « hors règle »"
 }
