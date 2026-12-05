@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.0234",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0234.zip",
-  "sha256": "7f55d788f0acf3ae3a950bc8e18e75e21b8795ad0073efe438077ef98d510429",
-  "taille": 5148945,
-  "date": "2026-12-05T01:34:28.915Z",
-  "notes": "Nouveau visuel : accueil redessiné, logo, six ambiances au choix dans l’accueil et les quatre outils"
+  "version": "2026.12.05.0303",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.0303.zip",
+  "sha256": "9049b540d975b124bb4dc27e8449877fe5785d898b50e38c335555325e7448e0",
+  "taille": 5149372,
+  "date": "2026-12-05T02:03:50.721Z",
+  "notes": "Atlas ancien en clair partout : Ciel, Primosophie, fenêtres Géométrie sacrée, Bibliothèque et Lettres"
 }
