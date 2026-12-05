@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.05.1216",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.1216.zip",
-  "sha256": "220c93703bca646397ebd3ab193647d70e73d6cdab0d69c774eaa2e09659aa25",
+  "version": "2026.12.05.1221",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.05.1221.zip",
+  "sha256": "3a0154872f94b9f34c24ba4fab67ac6962c0afca27a90d8ef69036da8ca8d402",
   "taille": 5153082,
-  "date": "2026-12-05T11:16:12.391Z",
+  "date": "2026-12-05T11:21:42.983Z",
   "notes": "Carte : plus de noms en double"
 }
