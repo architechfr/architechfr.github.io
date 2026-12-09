@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.09.2310",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.09.2310.zip",
-  "sha256": "d477ff4b9d200ec872ca824f3d43dbd9d866d47035560f184d6ff17b92b1bd89",
-  "taille": 10902473,
-  "date": "2026-12-09T22:11:00.700Z",
-  "notes": "Carte du ciel avec le cube d'Orion"
+  "version": "2026.12.09.2334",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.09.2334.zip",
+  "sha256": "4045ffbad58a30e4ee3e90041c7fadb0d3cbd053187c5c9e2d6b1cad2188128f",
+  "taille": 10902881,
+  "date": "2026-12-09T22:34:08.250Z",
+  "notes": "Navigation : retour à Templum partout"
 }
