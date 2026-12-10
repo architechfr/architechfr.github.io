@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.0137",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0137.zip",
-  "sha256": "f5da871bf39e091fb1f007f720ee0ddc986b23f757ae5902f0ed42d42ba63fe1",
-  "taille": 11019101,
-  "date": "2026-12-10T00:37:57.610Z",
-  "notes": "Réparation des tracés San Galgano"
+  "version": "2026.12.10.0144",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0144.zip",
+  "sha256": "398261e56cebc37d25a2fda9af1d133e9068f69d1af38a3495977ce3f71ff7ba",
+  "taille": 11019254,
+  "date": "2026-12-10T00:44:08.413Z",
+  "notes": "Tracé Rocamadour – Lac de Vène"
 }
