@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.0215",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0215.zip",
-  "sha256": "5341f5c3a1e4d11d0ed430c16f3c325d7449b16d3cefab3ebf801cb8edd26184",
-  "taille": 11021293,
-  "date": "2026-12-10T01:15:59.582Z",
-  "notes": "Présentation Durandal"
+  "version": "2026.12.10.0217",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0217.zip",
+  "sha256": "f61651c0ceb96ce006187cd90997e695b88fe86bf8d99ff17f5d423804966a44",
+  "taille": 11021601,
+  "date": "2026-12-10T01:17:56.407Z",
+  "notes": "Présentation villes en étoile"
 }
