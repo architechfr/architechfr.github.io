@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.0219",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0219.zip",
-  "sha256": "55066748f174f64f9f508782b54575930c30573dc1d6de34f323c1dd5f2790e2",
-  "taille": 11021798,
-  "date": "2026-12-10T01:19:47.166Z",
-  "notes": "Présentation pyramides"
+  "version": "2026.12.10.0821",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0821.zip",
+  "sha256": "c31cfbf2d1d0c3c6fea9ea66a30948fc8ec83265f6fcb1f52f87445284ac17b5",
+  "taille": 11023070,
+  "date": "2026-12-10T07:21:47.161Z",
+  "notes": "APK : boutons inutiles caches"
 }
