@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.0111",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0111.zip",
-  "sha256": "c0f1c9f7a2fb7a8736061221a44bd2d6d831da99120264de41ef547b59b6fbab",
-  "taille": 11018705,
-  "date": "2026-12-10T00:11:49.020Z",
-  "notes": "Notre-Dame de Paris V136"
+  "version": "2026.12.10.0121",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.10.0121.zip",
+  "sha256": "9cb67558927611d875f532cd07513eccf82e5db43abc9ecf32d41ccb37128d76",
+  "taille": 11019090,
+  "date": "2026-12-10T00:21:52.953Z",
+  "notes": "Notre-Dame : plein écran sur téléphone"
 }
