@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.1826",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1826.zip",
-  "sha256": "0c124e3fbd6b5f22d5e5b7da109a355014d1fdeabec1e1f7e0a6b0616ab02521",
-  "taille": 11143549,
-  "date": "2026-12-12T17:26:36.686Z",
-  "notes": "Démos : test du hasard retiré"
+  "version": "2026.12.12.1835",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1835.zip",
+  "sha256": "c76c7346d714b474dec45bf11a3ce88e7da01bfea1c83521bf03ff3732541c9e",
+  "taille": 11145919,
+  "date": "2026-12-12T17:36:01.085Z",
+  "notes": "Montrer : tracer entre des lieux ; lieu du jour"
 }
