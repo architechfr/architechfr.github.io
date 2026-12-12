@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.1225",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1225.zip",
-  "sha256": "77b70ab79f455d3239bc3aff53ab4fc6fc50596b0525755d981e179e39da2a4a",
-  "taille": 11141363,
-  "date": "2026-12-12T11:25:34.345Z",
-  "notes": "Tests du hasard : textes plus courts"
+  "version": "2026.12.12.1248",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1248.zip",
+  "sha256": "7b35cbb5ef7ea28cbf74178b137ec76254e0ced923aa8e4aa6f9028c27955ac3",
+  "taille": 11137698,
+  "date": "2026-12-12T11:48:11.682Z",
+  "notes": "Carte : fausses cathédrales de Russie et d'Ukraine retirées"
 }
