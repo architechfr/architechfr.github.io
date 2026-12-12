@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.0130",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0130.zip",
-  "sha256": "af1bece233743db5bd7a04b025cb265ed8370baafe6c0bbf425ff11ef81f3f5f",
-  "taille": 11032653,
-  "date": "2026-12-12T00:30:50.856Z",
-  "notes": "Mise à jour visible"
+  "version": "2026.12.12.0138",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0138.zip",
+  "sha256": "8b13a97c4f1e5c40b83d3a2ffcaca6c8aa89ee4d5463edbdcd412da994ae5ecb",
+  "taille": 11032991,
+  "date": "2026-12-12T00:38:39.239Z",
+  "notes": "Rosace : lieux et étiquettes"
 }
