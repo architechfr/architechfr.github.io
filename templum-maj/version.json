@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.0925",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0925.zip",
-  "sha256": "256637edf789e47b21ef22967b5209752227b189365dddbb445ab1702cb8a616",
-  "taille": 11141096,
-  "date": "2026-12-12T08:25:09.112Z",
-  "notes": "Carte : cathédrales et basiliques d'Europe, UNESCO, pèlerinages"
+  "version": "2026.12.12.1225",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1225.zip",
+  "sha256": "77b70ab79f455d3239bc3aff53ab4fc6fc50596b0525755d981e179e39da2a4a",
+  "taille": 11141363,
+  "date": "2026-12-12T11:25:34.345Z",
+  "notes": "Tests du hasard : textes plus courts"
 }
