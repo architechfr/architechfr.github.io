@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.0145",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0145.zip",
-  "sha256": "801a63b412e084b08d2f2f211ef5a08175b236cf01ca1ace9f9f350604c705d0",
-  "taille": 11034230,
-  "date": "2026-12-12T00:45:45.949Z",
-  "notes": "Rosace : légende et vue finale"
+  "version": "2026.12.12.0150",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0150.zip",
+  "sha256": "6df361792ec4f2b952a4f5a367b2e0b8a6e563a28f48cfc69d54fb5020fe5aed",
+  "taille": 11034269,
+  "date": "2026-12-12T00:50:42.331Z",
+  "notes": "Rosace : lieux en zoomant"
 }
