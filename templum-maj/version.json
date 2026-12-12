@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.1325",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1325.zip",
-  "sha256": "e5935b4359d8ed34e5cea38c0e806de33f477293ef35d85a012c00c238c6a0fc",
-  "taille": 11144204,
-  "date": "2026-12-12T12:25:42.135Z",
-  "notes": "Carte : noms des lieux en français"
+  "version": "2026.12.12.1338",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1338.zip",
+  "sha256": "ac98b70d3d59ed5bbf04b1149a53bfe394b097cde871d96a0041e71a92693285",
+  "taille": 11143923,
+  "date": "2026-12-12T12:38:28.393Z",
+  "notes": "Carte : fausses cathédrales de Roumanie et de Géorgie retirées"
 }
