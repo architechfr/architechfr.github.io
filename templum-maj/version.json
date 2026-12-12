@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.1338",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1338.zip",
-  "sha256": "ac98b70d3d59ed5bbf04b1149a53bfe394b097cde871d96a0041e71a92693285",
-  "taille": 11143923,
-  "date": "2026-12-12T12:38:28.393Z",
-  "notes": "Carte : fausses cathédrales de Roumanie et de Géorgie retirées"
+  "version": "2026.12.12.1826",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.1826.zip",
+  "sha256": "0c124e3fbd6b5f22d5e5b7da109a355014d1fdeabec1e1f7e0a6b0616ab02521",
+  "taille": 11143549,
+  "date": "2026-12-12T17:26:36.686Z",
+  "notes": "Démos : test du hasard retiré"
 }
