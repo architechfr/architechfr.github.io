@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.0150",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0150.zip",
-  "sha256": "6df361792ec4f2b952a4f5a367b2e0b8a6e563a28f48cfc69d54fb5020fe5aed",
-  "taille": 11034269,
-  "date": "2026-12-12T00:50:42.331Z",
-  "notes": "Rosace : lieux en zoomant"
+  "version": "2026.12.12.0159",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0159.zip",
+  "sha256": "9e4af340f3fa722b23ad2300b8a633950b5a428b61c2a2736f2b3c9fc2b03d2e",
+  "taille": 11034693,
+  "date": "2026-12-12T00:59:05.333Z",
+  "notes": "Montrer : Détails reste dans la démo"
 }
