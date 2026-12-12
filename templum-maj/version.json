@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.0103",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0103.zip",
-  "sha256": "16c3555849dac101992424cfd6ab0fd90b558e461b7e0baed6a10e424e5cced0",
-  "taille": 11030556,
-  "date": "2026-12-12T00:03:42.506Z",
-  "notes": "Rosace de Stonehenge"
+  "version": "2026.12.12.0124",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.12.0124.zip",
+  "sha256": "61294e05da1e00bf7530481c82045b149e54142e1c5f8de03700451211f4d291",
+  "taille": 11032120,
+  "date": "2026-12-12T00:24:40.390Z",
+  "notes": "Rosace et Montrer sans zoom"
 }
