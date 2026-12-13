@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2107",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2107.zip",
-  "sha256": "cf5db3ae3add99be7f34ed2637d19d7879a7d2358081c822ba914e35df8e6f1c",
-  "taille": 11651406,
-  "date": "2026-12-13T20:08:00.373Z",
-  "notes": "Tracé Chartres – Notre-Dame retiré"
+  "version": "2026.12.13.2112",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2112.zip",
+  "sha256": "e4e7ee1e6b51e7f4d6a2642c288e35bde1f1ce366d2fd602aec2b0e224599c64",
+  "taille": 11651598,
+  "date": "2026-12-13T20:12:53.331Z",
+  "notes": "Bouts des tracés recalés sur les monuments"
 }
