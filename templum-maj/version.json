@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.1846",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1846.zip",
-  "sha256": "98832a80bcbea520e5e7d37d5fa09ab8fd79f96312acffa77c9f9053503ad193",
-  "taille": 11651695,
-  "date": "2026-12-13T17:46:51.650Z",
-  "notes": "Plafond d'écart 1 km"
+  "version": "2026.12.13.1855",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1855.zip",
+  "sha256": "9f77001e73aac9dc60e6f08a133e1cb0b267fc9f52e785c9f0c473c36a519589",
+  "taille": 11651751,
+  "date": "2026-12-13T17:55:46.789Z",
+  "notes": "Correctif flèche bloquée au 11e alignement"
 }
