@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2134",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2134.zip",
-  "sha256": "caa01a34c26b9a9cef04b11cd5afcf1de0087253e506c80c346d09f651946b6b",
-  "taille": 11652062,
-  "date": "2026-12-13T20:34:18.284Z",
-  "notes": "Toucher un site ouvre sa ligne"
+  "version": "2026.12.13.2156",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2156.zip",
+  "sha256": "23e96b912df41c42e51e18737984f1d4ea5db9d3e9c7e8032dc6c9e5bdf22923",
+  "taille": 11652308,
+  "date": "2026-12-13T20:56:56.403Z",
+  "notes": "Carré orange touchable"
 }
