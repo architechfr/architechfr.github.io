@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.1958",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1958.zip",
-  "sha256": "79d58cbbe54519324750ad9ecdc6bf0477fa6146a24050946fad2fc9591d7f25",
-  "taille": 11652381,
-  "date": "2026-12-13T18:58:59.284Z",
-  "notes": "Règle de précision unique"
+  "version": "2026.12.13.2004",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2004.zip",
+  "sha256": "bd5cef652cf2f1419ca69c28641a490dccec67dcfc1869161cfa4f6f81baefcc",
+  "taille": 11652222,
+  "date": "2026-12-13T19:04:38.693Z",
+  "notes": "Règle de précision : derniers recoins"
 }
