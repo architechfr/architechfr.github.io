@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.0235",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.0235.zip",
-  "sha256": "95f4847e8f9e7cc5d71919c4ea71468f3215019715280cb5fcec2f9e6d35993c",
-  "taille": 11632720,
-  "date": "2026-12-13T01:35:34.888Z",
-  "notes": "Lourdes et Paris"
+  "version": "2026.12.13.0953",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.0953.zip",
+  "sha256": "22f35a0867ad12db61eba640dfd5904d2a9ecde2950bc623eafdb2023e0f1212",
+  "taille": 11625784,
+  "date": "2026-12-13T08:53:11.949Z",
+  "notes": "Correctif : carte figée au lancement"
 }
