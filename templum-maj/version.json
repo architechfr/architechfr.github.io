@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.1802",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1802.zip",
-  "sha256": "695fc7fa3312caa9b11df76c136494a2f6d2454d1a40e438eecdf7dfe4204c96",
-  "taille": 11657917,
-  "date": "2026-12-13T17:02:26.908Z",
-  "notes": "Lignes sans limite de longueur"
+  "version": "2026.12.13.1839",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1839.zip",
+  "sha256": "063d2783b2a983b5e3ae2cc1993107bc26559d9cca6608eea3093893c73e7fa6",
+  "taille": 11651549,
+  "date": "2026-12-13T17:39:08.569Z",
+  "notes": "Étoile et cases à cocher"
 }
