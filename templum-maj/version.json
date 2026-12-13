@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2011",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2011.zip",
-  "sha256": "181fc2eefa42fc890f42f5388093312b89a72da302b2baf94ac3b6cf2df22f78",
-  "taille": 11652449,
-  "date": "2026-12-13T19:11:51.102Z",
-  "notes": "Soleil, directions, rapports et Gizeh à la règle"
+  "version": "2026.12.13.2018",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2018.zip",
+  "sha256": "c3135101ab04917fcb195eeef156550f3f1641f0f51fa5d6a47c260d742778f1",
+  "taille": 11648280,
+  "date": "2026-12-13T19:18:14.586Z",
+  "notes": "Carte nettoyée : 64 tracés sans intérêt retirés"
 }
