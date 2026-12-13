@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.0953",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.0953.zip",
-  "sha256": "22f35a0867ad12db61eba640dfd5904d2a9ecde2950bc623eafdb2023e0f1212",
-  "taille": 11625784,
-  "date": "2026-12-13T08:53:11.949Z",
-  "notes": "Correctif : carte figée au lancement"
+  "version": "2026.12.13.1005",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1005.zip",
+  "sha256": "ad52f2544ab128046108e0cf4d749b7fd4e0b3ecf84eb4fc290620b60e980f78",
+  "taille": 11625785,
+  "date": "2026-12-13T09:05:34.038Z",
+  "notes": "Où suis-je : fiche au premier plan"
 }
