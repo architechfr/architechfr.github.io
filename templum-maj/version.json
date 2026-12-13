@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.1839",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1839.zip",
-  "sha256": "063d2783b2a983b5e3ae2cc1993107bc26559d9cca6608eea3093893c73e7fa6",
-  "taille": 11651549,
-  "date": "2026-12-13T17:39:08.569Z",
-  "notes": "Étoile et cases à cocher"
+  "version": "2026.12.13.1846",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1846.zip",
+  "sha256": "98832a80bcbea520e5e7d37d5fa09ab8fd79f96312acffa77c9f9053503ad193",
+  "taille": 11651695,
+  "date": "2026-12-13T17:46:51.650Z",
+  "notes": "Plafond d'écart 1 km"
 }
