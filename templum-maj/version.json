@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2050",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2050.zip",
-  "sha256": "969ffab9236a57d00b0c94222bbe963e3336d38c3ec8c512a4d1b7271de3701c",
-  "taille": 11651699,
-  "date": "2026-12-13T19:50:32.912Z",
-  "notes": "Navigation 3D commune au doigt"
+  "version": "2026.12.13.2107",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2107.zip",
+  "sha256": "cf5db3ae3add99be7f34ed2637d19d7879a7d2358081c822ba914e35df8e6f1c",
+  "taille": 11651406,
+  "date": "2026-12-13T20:08:00.373Z",
+  "notes": "Tracé Chartres – Notre-Dame retiré"
 }
