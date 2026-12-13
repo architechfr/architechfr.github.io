@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2040",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2040.zip",
-  "sha256": "2bb474c9984e43266454f8dfeaddfdc919fc99e66f76bb67d0f52179ede23ea0",
-  "taille": 11649337,
-  "date": "2026-12-13T19:40:49.589Z",
-  "notes": "Sites proches et alignements remis"
+  "version": "2026.12.13.2050",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2050.zip",
+  "sha256": "969ffab9236a57d00b0c94222bbe963e3336d38c3ec8c512a4d1b7271de3701c",
+  "taille": 11651699,
+  "date": "2026-12-13T19:50:32.912Z",
+  "notes": "Navigation 3D commune au doigt"
 }
