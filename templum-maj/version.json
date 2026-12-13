@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.1115",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1115.zip",
-  "sha256": "5e09443255491fd525155c4a670f8ca7f9dada3a146c7ba4abd78a03f23db5f1",
-  "taille": 11647601,
-  "date": "2026-12-13T10:15:58.022Z",
-  "notes": "Équateur penché (noms, légende, tropiques), axes de la carte dans Paris 3D, cercle du Trocadéro, axe historique corrigé"
+  "version": "2026.12.13.1311",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.1311.zip",
+  "sha256": "10d197dd44253018e6d6411f230fca5e840b407c9c24e851e2ccc840058d2455",
+  "taille": 11649471,
+  "date": "2026-12-13T12:11:27.875Z",
+  "notes": "Cercles des triangles isocèles, scène des triangles, rosace dans L'essentiel, pyramide du Perthus"
 }
