@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2004",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2004.zip",
-  "sha256": "bd5cef652cf2f1419ca69c28641a490dccec67dcfc1869161cfa4f6f81baefcc",
-  "taille": 11652222,
-  "date": "2026-12-13T19:04:38.693Z",
-  "notes": "Règle de précision : derniers recoins"
+  "version": "2026.12.13.2011",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2011.zip",
+  "sha256": "181fc2eefa42fc890f42f5388093312b89a72da302b2baf94ac3b6cf2df22f78",
+  "taille": 11652449,
+  "date": "2026-12-13T19:11:51.102Z",
+  "notes": "Soleil, directions, rapports et Gizeh à la règle"
 }
