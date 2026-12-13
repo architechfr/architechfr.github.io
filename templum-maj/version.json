@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2018",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2018.zip",
-  "sha256": "c3135101ab04917fcb195eeef156550f3f1641f0f51fa5d6a47c260d742778f1",
-  "taille": 11648280,
-  "date": "2026-12-13T19:18:14.586Z",
-  "notes": "Carte nettoyée : 64 tracés sans intérêt retirés"
+  "version": "2026.12.13.2026",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.13.2026.zip",
+  "sha256": "52bcfc1cbaf9cbd0c410f9046771ab2b52052af731efc571fb87d66bc671821f",
+  "taille": 11646891,
+  "date": "2026-12-13T19:26:19.907Z",
+  "notes": "Dossiers d'alignements recalculés"
 }
