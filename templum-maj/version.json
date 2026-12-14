@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.14.0806",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.14.0806.zip",
-  "sha256": "122e162f772bcc8fc8d680c7582406440010f20ddc316a20204c4cf4024202c3",
-  "taille": 11654768,
-  "date": "2026-12-14T07:06:04.850Z",
-  "notes": "Paris : nouvelle maquette fusionnée"
+  "version": "2026.12.14.0816",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.14.0816.zip",
+  "sha256": "31d53d779368faeb7703e659708d6f07c92fe3cbb37baad4de680587085dab72",
+  "taille": 11662794,
+  "date": "2026-12-14T07:16:40.238Z",
+  "notes": "Fusion PC + Paris"
 }
