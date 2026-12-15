@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.14.0806",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.14.0806.zip",
-  "sha256": "122e162f772bcc8fc8d680c7582406440010f20ddc316a20204c4cf4024202c3",
-  "taille": 11654768,
-  "date": "2026-12-14T07:06:04.850Z",
-  "notes": "Paris : nouvelle maquette fusionnée"
+  "version": "2026.12.15.2342",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.15.2342.zip",
+  "sha256": "4de500a1ff229df7c29d81a0dd43a4beadfe6f8c702ed7fb2e973cdc95970638",
+  "taille": 13967369,
+  "date": "2026-12-15T22:42:19.250Z",
+  "notes": "Chambord et Vatican ; fusion terminée"
 }
