@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.2310",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2310.zip",
-  "sha256": "90b3ada4122c8b687a9e2caf53a8545af06a016260725b5ab914afca6489de96",
-  "taille": 14550415,
-  "date": "2026-12-16T22:10:26.380Z",
-  "notes": "Démo Gizeh refaite pas à pas"
+  "version": "2026.12.16.2314",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2314.zip",
+  "sha256": "a6f3b20aacd55c3ab8dd8dc7b1923e843a69ea06cb50872b2aecbff33d911103",
+  "taille": 14550133,
+  "date": "2026-12-16T22:14:10.892Z",
+  "notes": "Démo Gizeh : 4 étapes"
 }
