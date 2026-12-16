@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.2056",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2056.zip",
-  "sha256": "e7046be19f7512c2fe503ed47157d2d0de0e7a4f8a732f02d2deec1bcd899750",
-  "taille": 14554134,
-  "date": "2026-12-16T19:56:15.580Z",
-  "notes": "Noms des lieux en français"
+  "version": "2026.12.16.2156",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2156.zip",
+  "sha256": "ab32d486cd42b78af7a870ec1b67b87ff1d0df7f99c8e63965dd2284af7e714e",
+  "taille": 14546799,
+  "date": "2026-12-16T20:56:39.410Z",
+  "notes": "Rosace : Détails lisible ; Analyser ce lieu pendant une démo, avec retour à la démo"
 }
