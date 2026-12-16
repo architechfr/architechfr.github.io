@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.2004",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2004.zip",
-  "sha256": "4075238189aeebbe39ddf1a3eb75eca48badeeaf1cb3b67ca1fff2f70740acd3",
-  "taille": 14555972,
-  "date": "2026-12-16T19:04:26.992Z",
-  "notes": "Carte : fond satellite seul (mode Plan retiré), fond hors ligne sans rectangle ; rosace : tous les lieux sur les traits"
+  "version": "2026.12.16.2056",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2056.zip",
+  "sha256": "e7046be19f7512c2fe503ed47157d2d0de0e7a4f8a732f02d2deec1bcd899750",
+  "taille": 14554134,
+  "date": "2026-12-16T19:56:15.580Z",
+  "notes": "Noms des lieux en français"
 }
