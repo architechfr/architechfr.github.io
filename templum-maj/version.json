@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.0908",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.0908.zip",
-  "sha256": "afebd6965f771c12da6aa0da82fcff9b510e34831e979fe971d521c88b39f540",
-  "taille": 14588038,
-  "date": "2026-12-16T08:08:44.016Z",
-  "notes": "Essai du globe 3D (bouton 3D sur la carte)"
+  "version": "2026.12.16.0921",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.0921.zip",
+  "sha256": "50fd439c917d57e6eff2c9e377cbb3fff7c2f90d81f6bbc2681b10efd9a1ce0f",
+  "taille": 14315517,
+  "date": "2026-12-16T08:21:44.401Z",
+  "notes": "Carte satellite ; Visiter en 3D"
 }
