@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.2156",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2156.zip",
-  "sha256": "ab32d486cd42b78af7a870ec1b67b87ff1d0df7f99c8e63965dd2284af7e714e",
-  "taille": 14546799,
-  "date": "2026-12-16T20:56:39.410Z",
-  "notes": "Rosace : Détails lisible ; Analyser ce lieu pendant une démo, avec retour à la démo"
+  "version": "2026.12.16.2209",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2209.zip",
+  "sha256": "c003b47838efc1c51ff557edecd600bf8fe4c11142802c277e86a88069966f73",
+  "taille": 14547050,
+  "date": "2026-12-16T21:09:15.944Z",
+  "notes": "Rosace : ordre des étapes, vue du pôle Sud"
 }
