@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.1939",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.1939.zip",
-  "sha256": "b4c4781656e9e368431bd4a7a8b3b613f9211d40c7f6433f49bb424f25cca737",
-  "taille": 14331459,
-  "date": "2026-12-16T18:39:23.356Z",
-  "notes": "Rosace de Stonehenge : tous les lieux sur les traits (Bourganeuf, 645 monuments protégés)"
+  "version": "2026.12.16.2004",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2004.zip",
+  "sha256": "4075238189aeebbe39ddf1a3eb75eca48badeeaf1cb3b67ca1fff2f70740acd3",
+  "taille": 14555972,
+  "date": "2026-12-16T19:04:26.992Z",
+  "notes": "Carte : fond satellite seul (mode Plan retiré), fond hors ligne sans rectangle ; rosace : tous les lieux sur les traits"
 }
