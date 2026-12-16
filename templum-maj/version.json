@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.1858",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.1858.zip",
-  "sha256": "13e5c5a12485714b36afadbbdbd87bcc474f5fad89c9399c80eb3d78a391cea0",
-  "taille": 14308797,
-  "date": "2026-12-16T17:58:16.344Z",
-  "notes": "Présentations : la carte satellite revient en fond"
+  "version": "2026.12.16.1928",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.1928.zip",
+  "sha256": "e884236d2313741231a1c3dcb2be2087056b76a2a500f336f32ca33909c4b764",
+  "taille": 14317326,
+  "date": "2026-12-16T18:28:22.632Z",
+  "notes": "Ligne royale fusionnée, rosace jusqu'au pôle Sud"
 }
