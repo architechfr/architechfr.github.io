@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.2237",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2237.zip",
-  "sha256": "7ce7efcda7ce448cfce886277941654433c7b5642e6de62cc38ae92e42d0dace",
-  "taille": 14548148,
-  "date": "2026-12-16T21:37:43.864Z",
-  "notes": "Rosace : rôle du cercle de 16,18 millions de km²"
+  "version": "2026.12.16.2245",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.2245.zip",
+  "sha256": "f6f5f97ca426ec0d326f78c236f7712bdd0f49131a8e2b96b7d026fbfe9443a6",
+  "taille": 14549027,
+  "date": "2026-12-16T21:45:50.360Z",
+  "notes": "Rosace : étiquettes des cercles expliquées au toucher"
 }
