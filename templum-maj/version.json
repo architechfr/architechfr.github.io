@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.15.2342",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.15.2342.zip",
-  "sha256": "4de500a1ff229df7c29d81a0dd43a4beadfe6f8c702ed7fb2e973cdc95970638",
-  "taille": 13967369,
-  "date": "2026-12-15T22:42:19.250Z",
-  "notes": "Chambord et Vatican ; fusion terminée"
+  "version": "2026.12.16.0817",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.0817.zip",
+  "sha256": "5c23622a7b22de784507259d71c87c5ddf5ec2f5be60e670c99a5060b6b5b457",
+  "taille": 14021149,
+  "date": "2026-12-16T07:17:33.929Z",
+  "notes": "Chambord V02 : le site réel (jardins, canal, douves relevés sur l'IGN)"
 }
