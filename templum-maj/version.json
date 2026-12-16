@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.16.1009",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.1009.zip",
-  "sha256": "dbf44d563f6c817278e8c380034cafb80b2c5b4b67eb2a2abca3576187bc08bb",
-  "taille": 14316587,
-  "date": "2026-12-16T09:09:30.708Z",
-  "notes": "Figures en tête de la fiche d'un lieu"
+  "version": "2026.12.16.1858",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.16.1858.zip",
+  "sha256": "13e5c5a12485714b36afadbbdbd87bcc474f5fad89c9399c80eb3d78a391cea0",
+  "taille": 14308797,
+  "date": "2026-12-16T17:58:16.344Z",
+  "notes": "Présentations : la carte satellite revient en fond"
 }
