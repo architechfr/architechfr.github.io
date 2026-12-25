@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.25.2157",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.25.2157.zip",
-  "sha256": "2daa6fde296504febe95f5b3cf8267811856d3eb8ca6ea3e3d87623cf02f8951",
-  "taille": 48689165,
-  "date": "2026-12-25T20:57:41.590Z",
-  "notes": "Recherche de lieux et diaporama"
+  "version": "2026.12.25.2204",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.25.2204.zip",
+  "sha256": "7380ca61a6cbd9593674e9ef2d22b546e662077dc7a80ebd3710442aed03daad",
+  "taille": 48694853,
+  "date": "2026-12-25T21:04:36.154Z",
+  "notes": "Mondes : plein écran et navigation"
 }
