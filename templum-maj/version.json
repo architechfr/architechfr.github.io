@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.24.1032",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.24.1032.zip",
-  "sha256": "524d86e9fb62dc6d342d20525ff03b1b456b0fde7d334083b8ed96fded42709e",
-  "taille": 18615885,
-  "date": "2026-12-24T09:32:07.476Z",
-  "notes": "Globe : vue Passage"
+  "version": "2026.12.25.1147",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.25.1147.zip",
+  "sha256": "7f744a1127e3f72120e5b3b65704c0913e2a3e42418e201cc588bba12011d87a",
+  "taille": 18616143,
+  "date": "2026-12-25T10:47:04.557Z",
+  "notes": "Jouarre ajoutée à la carte"
 }
