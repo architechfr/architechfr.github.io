@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.27.1911",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.27.1911.zip",
-  "sha256": "899bd0b6855b55e43fc0741434c835acd37d2d8a62cec59c105ff170b688e807",
-  "taille": 48747794,
-  "date": "2026-12-27T18:11:05.157Z",
-  "notes": "Tracer une ligne point par point"
+  "version": "2026.12.27.1924",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.27.1924.zip",
+  "sha256": "3d80205059ca10b63f35d9961fc3a282b1e471c3e29a2d18560eff08426ee264",
+  "taille": 48747985,
+  "date": "2026-12-27T18:24:55.670Z",
+  "notes": "Correction : la recherche ne fige plus"
 }
