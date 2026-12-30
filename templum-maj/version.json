@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.30.2351",
-  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.30.2351.zip",
-  "sha256": "c9c892045342defe42f5fe3af351bb383bceba7cfc2463e5ebf5ad3f2359533c",
-  "taille": 49372529,
-  "date": "2026-12-30T22:52:02.976Z",
-  "notes": "Globe, écran Vitesse : on sent mieux les 100 et les 300 km/h"
+  "version": "2026.12.31.0003",
+  "url": "https://architechfr.github.io/templum-maj/templum-2026.12.31.0003.zip",
+  "sha256": "a371a59ab9a58b97218cb3d0563296449709a6bc5bc3b25f45fefdca2997008f",
+  "taille": 49373154,
+  "date": "2026-12-30T23:03:20.018Z",
+  "notes": "Lignes sacrées : plus de zoom non voulu près des pôles, gestes à deux doigts refaits"
 }
