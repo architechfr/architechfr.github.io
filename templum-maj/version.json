@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.01.1359",
-  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.01.1359.zip",
-  "sha256": "3f4f045a874f86d73c1f860c666fe0b5598bccd881803cc9afd321a26c0a265d",
+  "version": "2027.01.01.1400",
+  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.01.1400.zip",
+  "sha256": "6a6e2ab9d51093b35dc36fd2be7b45566dd0ceb05bca1ad28a69e13fc9c9d327",
   "taille": 49653044,
-  "date": "2027-01-01T12:59:43.966Z",
-  "notes": "Barre commune à cinq boutons"
+  "date": "2027-01-01T13:00:48.531Z",
+  "notes": "Figures : bouton Voir sur la carte"
 }
