@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.01.2341",
-  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.01.2341.zip",
-  "sha256": "cd4aecc96221bb14893a382085ab460f0946d74d25e15e23b3aee139a6e09cdc",
-  "taille": 49667824,
-  "date": "2027-01-01T22:41:38.903Z",
-  "notes": "Mesures des astres dans la fiche d'une longueur"
+  "version": "2027.01.02.0024",
+  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.02.0024.zip",
+  "sha256": "02a0804a5d4bf5c8fe5451e51395c36204b29a0b1f299bb2586746806a795363",
+  "taille": 49667988,
+  "date": "2027-01-01T23:24:53.599Z",
+  "notes": "Coïncidences : sphère dans le cube et quadrature"
 }
