@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.01.2053",
-  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.01.2053.zip",
-  "sha256": "178185a79cdd31452ea9d6cd60e093c380780756653b1eb2aec50d7a4d39ea38",
-  "taille": 49653652,
-  "date": "2027-01-01T19:53:54.870Z",
-  "notes": "Étoile à 24 directions"
+  "version": "2027.01.01.2143",
+  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.01.2143.zip",
+  "sha256": "4f733409d6034bf1118392d36d040c4f1de1bfbb6ce124959e6d64b6f67162c8",
+  "taille": 49656092,
+  "date": "2027-01-01T20:43:40.967Z",
+  "notes": "Précision dans Calques et mode Soleil"
 }
