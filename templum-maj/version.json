@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.01.2334",
-  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.01.2334.zip",
-  "sha256": "9ba9a59fec1ebc0b7d9aa5a3ff8bd87bf1f42d1acc7725b4e46a8af71a696365",
-  "taille": 49666559,
-  "date": "2027-01-01T22:34:42.313Z",
-  "notes": "Maquettes des astres : la sphère dans le cube"
+  "version": "2027.01.01.2341",
+  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.01.2341.zip",
+  "sha256": "cd4aecc96221bb14893a382085ab460f0946d74d25e15e23b3aee139a6e09cdc",
+  "taille": 49667824,
+  "date": "2027-01-01T22:41:38.903Z",
+  "notes": "Mesures des astres dans la fiche d'une longueur"
 }
