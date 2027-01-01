@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.02.0024",
-  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.02.0024.zip",
-  "sha256": "02a0804a5d4bf5c8fe5451e51395c36204b29a0b1f299bb2586746806a795363",
-  "taille": 49667988,
-  "date": "2027-01-01T23:24:53.599Z",
-  "notes": "Coïncidences : sphère dans le cube et quadrature"
+  "version": "2027.01.02.0031",
+  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.02.0031.zip",
+  "sha256": "e0a62d6f50e5de84219a2c2d0a8eae2f0731a7ba812b3bb24904d692329cabc8",
+  "taille": 49668543,
+  "date": "2027-01-01T23:31:28.210Z",
+  "notes": "Bouton Tous remis, acces directs repares"
 }
