@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.02.0040",
-  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.02.0040.zip",
-  "sha256": "cec72079dcd0865d358d0a10fe0bb0cb5aa049b529a09cd84770e6f5f84e7ff9",
-  "taille": 49668543,
-  "date": "2027-01-01T23:40:24.700Z",
-  "notes": "Coïncidences : sphère dans le cube et quadrature"
+  "version": "2027.01.02.0312",
+  "url": "https://architechfr.github.io/templum-maj/templum-2027.01.02.0312.zip",
+  "sha256": "c7850e1bf31760eca3279629fe27a895a7c6b859bfd0d0d453d48994c83812e9",
+  "taille": 49669162,
+  "date": "2027-01-02T02:12:30.777Z",
+  "notes": "Cartes de Gleason et d'Urbano Monte"
 }
